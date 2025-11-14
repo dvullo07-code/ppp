@@ -1,0 +1,113 @@
+/*
+
+
+<div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div>
+<h4 className="text-sm text-gray-500">Skills</h4>
+<ul className="mt-2 space-y-1 text-gray-700">
+<li>React / Next.js</li>
+<li>TypeScript</li>
+<li>Tailwind CSS</li>
+<li>Design systems & accessibility</li>
+</ul>
+</div>
+
+
+<div>
+<h4 className="text-sm text-gray-500">Availability</h4>
+<p className="mt-2 text-gray-700">Open to freelance and full-time roles.</p>
+</div>
+</div>
+</section>
+
+
+{/* Projects */}
+<section id="projects" className="mt-12">
+<h3 className="text-2xl font-semibold">Selected projects</h3>
+<div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+{/** Project card - duplicate/replace for your real projects **/}
+<article className="bg-white rounded-2xl p-6 shadow hover:shadow-md transition">
+<div className="flex items-start justify-between">
+<div>
+<h4 className="font-semibold">Project One</h4>
+<p className="mt-2 text-sm text-gray-600">A short description of the project and the role played.</p>
+</div>
+<div className="text-sm text-gray-400">2024</div>
+</div>
+
+
+<div className="mt-4">
+<img src="/project-1.jpg" alt="Project one" className="w-full h-40 object-cover rounded-md" />
+</div>
+
+
+<div className="mt-4 flex items-center justify-between">
+<a className="text-sm underline" href="#">View case study</a>
+<div className="text-sm text-gray-500">React · Design</div>
+</div>
+</article>
+
+
+<article className="bg-white rounded-2xl p-6 shadow hover:shadow-md transition">
+<div className="flex items-start justify-between">
+<div>
+<h4 className="font-semibold">Project Two</h4>
+<p className="mt-2 text-sm text-gray-600">A short description of the project and the role played.</p>
+</div>
+<div className="text-sm text-gray-400">2023</div>
+</div>
+
+
+<div className="mt-4">
+<img src="/project-2.jpg" alt="Project two" className="w-full h-40 object-cover rounded-md" />
+</div>
+
+
+<div className="mt-4 flex items-center justify-between">
+<a className="text-sm underline" href="#">View case study</a>
+<div className="text-sm text-gray-500">Next.js · UI</div>
+</div>
+</article>
+</div>
+</section>
+
+
+{/* Contact */}
+<section id="contact" className="mt-12 bg-white rounded-2xl p-8 shadow-sm">
+<h3 className="text-2xl font-semibold">Contact</h3>
+<p className="mt-2 text-gray-600">Interested in working together? Send me a message.</p>
+
+
+<form className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4" onSubmit={(e) => { e.preventDefault(); alert('Replace with real form handler'); }}>
+<input className="p-3 border border-gray-200 rounded-md" placeholder="Your name" />
+<input className="p-3 border border-gray-200 rounded-md" placeholder="Email" />
+<input className="md:col-span-2 p-3 border border-gray-200 rounded-md" placeholder="Subject" />
+<textarea className="md:col-span-2 p-3 border border-gray-200 rounded-md" rows={5} placeholder="Message" />
+<div className="md:col-span-2">
+<button type="submit" className="px-6 py-3 bg-indigo-600 text-white rounded-lg">Send message</button>
+</div>
+</form>
+</section>
+
+
+</main>
+
+
+<footer className="border-t bg-white mt-12">
+<div className="max-w-5xl mx-auto p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+<div className="flex items-center gap-3">
+<div className="w-8 h-8 rounded-full bg-gray-200 flex items-center justify-center">DV</div>
+<div className="text-sm text-gray-600">© {new Date().getFullYear()} Dario Vullo</div>
+</div>
+
+
+<div className="flex items-center gap-4 text-gray-600">
+<a href="#" aria-label="Github"><Github size={16} /></a>
+<a href="#" aria-label="LinkedIn"><Linkedin size={16} /></a>
+<a href="mailto:hello@example.com" aria-label="Email"><Mail size={16} /></a>
+</div>
+</div>
+</footer>
+</div>
+);
+}
